@@ -1,19 +1,19 @@
 class Dew < Formula
   desc "Local-first, zero-telemetry macOS CLI that checks every app and dev tool for updates"
   homepage "https://github.com/zixun-ai/dew"
-  version "0.1.4"
+  version "0.1.5"
   license "GPL-3.0-only"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/zixun-ai/dew/releases/download/v0.1.4/dew_0.1.4_darwin_arm64.tar.gz"
-    sha256 "eea1dd7a033fde8078bdbc4efa92714e3fa0baf9c9b9c9270455ee4817e6f72e"
+    url "https://github.com/zixun-ai/dew/releases/download/v0.1.5/dew_0.1.5_darwin_arm64.tar.gz"
+    sha256 "c6f5c054fc9cf83f5dfd66e1967a3073458eeb4fea19396e804fc5901c6b7d1b"
   end
 
   on_intel do
-    url "https://github.com/zixun-ai/dew/releases/download/v0.1.4/dew_0.1.4_darwin_amd64.tar.gz"
-    sha256 "a633dc6905a45a6c5a37932ed125f058bc1468e13d3362060a56820915623bdf"
+    url "https://github.com/zixun-ai/dew/releases/download/v0.1.5/dew_0.1.5_darwin_amd64.tar.gz"
+    sha256 "20f274e6410a0aa3959589d000592724250e8dfb6c9f060c999a777c8b5bd61c"
   end
 
   def install
